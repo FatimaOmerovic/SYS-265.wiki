@@ -8,3 +8,17 @@ install it on client:
 
 test it on FW:
 * "snmpwalk -Os -c SYS265 -v2c fw01-fatima system"
+
+We remotely managed our linux servers using PuTTY or SSH. PuTTYing into web01, we run the install syntax and go into the file "/etc/snmp/snmpd.conf", clear it out and write:
+
+com2sec myNetwork 10.0.5.0/24 SYS265
+group myROGroup v2c myNetwork
+view all included .1 80
+access myROGroup "" any noauth exact all none none
+
+Make sure to enable and start snmpd service, check the status of service and debug errors. Allow port 161/udp or the snmp service through the firewall permanently.
+
+We installed SNMP service feature on AD01, and SNMP-Tools Remote Administrations feature on MGMT. We enabled remote management on AD01 and after we configured the firewall we were able to manage it on our MGMT server. On MGMT: PSSession into AD and write: 
+
+"Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True"
+
