@@ -22,3 +22,9 @@ We installed SNMP service feature on AD01, and SNMP-Tools Remote Administrations
 
 "Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True"
 
+### Lecture things related to lab:
+A community string is basically a password, sent in clear text & defaulted to “public”, is used to access Read-Only resources. 
+
+Trap: An alternative is to set a condition on the SNMP enabled device, where when a certain threshold is reached (ex: CPU temperature)
+
+
