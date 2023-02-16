@@ -8,6 +8,8 @@ Docker-compose installed
 
 [Click here to install](https://github.com/FatimaOmerovic/SYS-265/wiki/Docker-Lab)
 
+
+
 You want to go ahead and create a new text file by typing the command: "sudo nano docker-compose.yml" and insert what the image has below. Make sure you indent correctly, or else it will not work.
 ![](https://i.gyazo.com/324c2dd0025c221837cde53e94cfa0fe.png)
 
