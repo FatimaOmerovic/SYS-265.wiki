@@ -9,6 +9,8 @@ Docker-compose installed
 [Click here to install](https://github.com/FatimaOmerovic/SYS-265/wiki/Docker-Lab)
 
 
+***
+
 
 ### docker-compose.yml:
 
