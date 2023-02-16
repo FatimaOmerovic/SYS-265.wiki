@@ -1,5 +1,3 @@
-https://hub.docker.com/_/mongo
-
 # MONGO! 
 
 ### What is mongo? 
@@ -13,3 +11,4 @@ Docker-compose installed
 
 ![](https://i.gyazo.com/324c2dd0025c221837cde53e94cfa0fe.png)
 
+Source: https://hub.docker.com/_/mongo
