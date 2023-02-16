@@ -20,4 +20,5 @@ After saving that, the next command you want to run is "docker compose up -d" an
 Then to make sure the state of your containers are 'Up', run "docker-compose ps". If your containers aren't up, research the code or status and figure out why. 
 
 Then open a web browser and navigate over to 'yourip:port' and complete set up.  
+
 Source: https://hub.docker.com/_/mongo
