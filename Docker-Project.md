@@ -5,7 +5,7 @@
 
 ### Pre-reqs:
 Docker-compose installed
-Click this link to do the following: https://github.com/FatimaOmerovic/SYS-265/wiki/Docker-Lab
+[Click here to install](https://github.com/FatimaOmerovic/SYS-265/wiki/Docker-Lab)
 
 
 
